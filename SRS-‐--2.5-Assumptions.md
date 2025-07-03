@@ -3,6 +3,7 @@
 The following assumptions have been made regarding the system's development, deployment, and operation. If any of these assumptions prove incorrect, project costs, timelines, or functionality may be affected.
 
 ### 2.5.1 Internet Availability
+
 * All users and administrators are assumed to have access to reliable, high-speed internet.
 
 * The system's key functions depend on internet connectivity, such as authentication, checkout, notifications, and order tracking.
